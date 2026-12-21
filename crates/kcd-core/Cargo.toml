@@ -1,0 +1,6 @@
+[package]
+name = "kcd-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Core cafe/hotel menu guide, order planner, and listing metadata for KCD (Dada Bhai Hotel)"
