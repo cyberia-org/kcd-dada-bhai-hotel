@@ -44,3 +44,36 @@
 | COCOMO II.2000 — Nominal | 0.862 | 2.50 | 379.5 | 4.91 | 0.51 | **$28,092** | **23,87,790** |
 | COCOMO II.2000 — Classical Calibrated | 0.862 | 1.18 | 179.3 | 3.87 | 0.30 | **$13,268** | **11,27,753** |
 | **COCOMO II.2000 — AI-Tools Calibrated** | **0.862** | **0.53** | **80.6** | **3.00** | **0.18** | **$5,967** | **5,07,167** |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **2** attributed AI session(s) and enriched via `gh` for `cyberia-org/kcd-dada-bhai-hotel`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`cyberia-org/kcd-dada-bhai-hotel`](https://github.com/cyberia-org/kcd-dada-bhai-hotel) (Public, `286 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **2** |
+| **Deduplicated Brain Data** | **1.78 MB** (`1,825.2 KB`) |
+| **Raw Brain On-Disk Footprint** | 2.30 MB (`2,359.9 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **13,672** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `2.20 KB/SLOC` (`16.5 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `6.38x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$5,693** (`4,83,882 INR`, `0.51 PM`) |
+| **Brain-Weighted Pro LLM Allocation (2.10% share)** | **$7** (`629 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 127.9 KB | 0.12 MB | 7.0% |
+| Steps, Tasks & Messages | 59.5 KB | 0.06 MB | 3.3% |
+| Scratch Scripts (`scratch/`) | 211.7 KB | 0.21 MB | 11.6% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 1,426.2 KB | 1.39 MB | 78.1% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
