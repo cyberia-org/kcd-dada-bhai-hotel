@@ -1,0 +1,17 @@
+{
+  "name": "kcd-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for KCD (Dada Bhai Hotel) landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "kcd_wasm_bg.wasm",
+    "kcd_wasm.js",
+    "kcd_wasm.d.ts"
+  ],
+  "main": "kcd_wasm.js",
+  "types": "kcd_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
